@@ -30,5 +30,5 @@ Run the software by typing
 ```bash
 python3 main.py
 ```
-Visit #fsdfsdf to get more information about how to use the software
+Visit [[Using the software]] to get more information about how to use the software
 
