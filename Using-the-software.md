@@ -19,3 +19,7 @@ You can specify two types of 2D plots that display time-dependent series in .odt
 
 _Matplotlib_ is generally better-looking but much slower and has more features. However, if you require speed, go for _2D OpenGl engine_ plots. Adding any of these widgets to widget pane, will prompt a style menu - pick a column from .odt file to display and specify some styling options. 
 
+There is also a third 2D plot option:
+* 2D Layer
+
+2D Layer plots a selected layer on the 2D surface where a colour of the pixel is determined according to the dot product performed on the picked relative vector. Uses Matplotlib engine, thus it is not recommended to use with multiple windows on a greater display speed.
