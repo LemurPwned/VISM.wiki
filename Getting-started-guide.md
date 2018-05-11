@@ -20,6 +20,8 @@ If you've cloned or downloaded this project, go to the main project folder and t
 ```bash
 pip3 install -r requirements.txt
 ```
+> None that your alias for pip might be `pip3`, `pip3.5` etc. instead of `pip` 
+
 This command should install all of the required python packages required to run the software. If any package fails to install, please resolve the installation issue and then proceed with further instructions.
 
 As we've installed all the requirements, we are almost ready to go!
@@ -28,13 +30,13 @@ As we've installed all the requirements, we are almost ready to go!
 We need to set up Cython code that makes the python code run faster as it is precompiled to C lanugage. In order to do that, make sure you run a makefile by typing `make` in a command line. If you are on Windows machine, then just run the following command that uses python:
 
 ```bash
-python3 cython_modules/ex_setup.py build_ext --build-lib cython_modules/build --inplace
+python cython_modules/ex_setup.py build_ext --build-lib cython_modules/build --inplace
 ```
 > None that your alias for python 3.5 or higher might be `python`, `python3.5` etc. instead of `python3` 
 
 If there are any problems later with Cython despite successfull build, then go to _cython_modules_ folder and run:
 ```bash
-python3 setup.py build_ext --inplace
+python setup.py build_ext --inplace
 ```
 _This step might not be necessary since we have provided automatic build feature that builds up the Cython code at the start of the software._
 
@@ -42,7 +44,7 @@ _This step might not be necessary since we have provided automatic build feature
 Congratulations, if none of the above failed, you're ready to go! 
 Run the software by typing
 ```bash
-python3 main.py
+python main.py
 ```
 Visit [[Using the software]] to get more information about how to use the software
 
