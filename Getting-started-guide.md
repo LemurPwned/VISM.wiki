@@ -8,16 +8,15 @@ To do that, please go to [Python main page](https://www.python.org/) and install
 
 ### Getting release
 There are several options to download software
-1. Cloning git repository
+1. Cloning git repository <br />
 This option requires git software. If you have it, you probably know how to clone a repository
 2. Downloading release
-Standard way of downloading this software
-
-Go [here](https://github.com/LemurPwned/spintronics-visual/releases) 
-and pick the most suitable release (if you don't know which one, pick latest)
+Standard way of downloading this software <br />
+Go [here](https://github.com/LemurPwned/spintronics-visual/releases) and pick the most suitable release <br />
+(if you don't know which one, pick latest)
 
 ### Installing requirements
-If you've cloned this project, go to the main project folder and type in:
+If you've cloned or downloaded this project, go to the main project folder and type in:
 ```bash
 pip3 install -r requirements.txt
 ```
