@@ -1,7 +1,7 @@
 # Getting started
 This page will take you on the quick installation tour and will help you set up the environment for spintronics-visual software. 
 Following instructions should be valid for all modern platforms and operating systems (including Windows/Mac/Linux)
-
+<br /> Please see [[Requirements]] section for potential requirements for your system.
 ### Installing python 3.5 or higher
 Firstly, make sure you have installed Python 3.5 or newer. 
 To do that, please go to [Python main page](https://www.python.org/) and install the software.
