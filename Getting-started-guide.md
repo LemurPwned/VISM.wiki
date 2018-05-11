@@ -34,7 +34,7 @@ python3 cython_modules/ex_setup.py build_ext --build-lib cython_modules/build --
 
 If there are any problems later with Cython despite successfull build, then go to _cython_modules_ folder and run:
 ```bash
-python3 setup.py build_ext --build-lib cython_modules/build --inplace
+python3 setup.py build_ext --inplace
 ```
 _This step might not be necessary since we have provided automatic build feature that builds up the Cython code at the start of the software._
 
