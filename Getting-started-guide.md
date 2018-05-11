@@ -12,8 +12,9 @@ There are several options to download software
 This option requires git software. If you have it, you probably know how to clone a repository
 2. Downloading release
 Standard way of downloading this software
-Go here: https://github.com/LemurPwned/spintronics-visual/releases
-Pick the most suitable release (if you don't know which one, pick latest)
+
+Go [here](https://github.com/LemurPwned/spintronics-visual/releases) 
+and pick the most suitable release (if you don't know which one, pick latest)
 
 ### Installing requirements
 If you've cloned this project, go to the main project folder and type in:
