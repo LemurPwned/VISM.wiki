@@ -1,9 +1,19 @@
 # Getting started
-This page will take you on the quick installation tour and will help you set up the environment for spintronics-visual software.
+This page will take you on the quick installation tour and will help you set up the environment for spintronics-visual software. 
+Following instructions should be valid for all modern platforms and operating systems (including Windows/Mac/Linux)
 
 ### Installing python 3.5 or higher
 Firstly, make sure you have installed Python 3.5 or newer. 
 To do that, please go to [Python main page](https://www.python.org/) and install the software.
+
+### Getting release
+There are several options to download software
+1. Cloning git repository
+This option requires git software. If you have it, you probably know how to clone a repository
+2. Downloading release
+Standard way of downloading this software
+Go here: https://github.com/LemurPwned/spintronics-visual/releases
+Pick the most suitable release (if you don't know which one, pick latest)
 
 ### Installing requirements
 If you've cloned this project, go to the main project folder and type in:
