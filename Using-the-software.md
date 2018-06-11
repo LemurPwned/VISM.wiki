@@ -6,7 +6,7 @@ As you open the app, you'll see a large button 'Add Widget' in the middle of the
 > Directory must contain **both** .odt and .omf files (there should be just one .odt file in the selected directory, but there can by plenty of .omf files). 
 
 ## OpenGL
-We use OpenGL framework to render 3D objects representing magnetic layers. You can add two types of OpenGL widgets for now: CUBIC and VECTOR. The first one will draw cubic objects and the second, vectors (representing magnetisation vectors). Attempting to add any of these would prompt a settings menu. There you can specify: 
+We use OpenGL framework to render 3D objects representing magnetic layers. You can add two types of OpenGL widgets for now: CUBIC, ARROW and VECTOR. The first one will draw cubic objects and the second, high quality arrows and the third - vectors (representing magnetisation vectors). Attempting to add any of these would prompt a settings menu. There you can specify: 
 * **Averaging** - this reduces the number of vectors by sampling randomly - decreases computational complexity, use when your machine is not really powerful, 
 * **Decimation** - takes every n'th vector and then compensates for doing so by enlarging the leftover objects,
 * **Layers** - you can select which layer to display, or all of them,
