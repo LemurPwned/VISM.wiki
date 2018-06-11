@@ -27,16 +27,20 @@ This command should install all of the required python packages required to run 
 As we've installed all the requirements, we are almost ready to go!
 
 ### Building Cython
-We need to set up Cython code that makes the python code run faster as it is precompiled to C lanugage. In order to do that, make sure you run a makefile by typing `make` in a command line. If you are on Windows machine, then just run the following command that uses python:
+We need to set up Cython code that makes the python code run faster as it is precompiled to C lanugage. In order to do that, make sure you run a makefile by typing `make` in a command line. 
 
-```bash
-python cython_modules/ex_setup.py build_ext --build-lib cython_modules/build --inplace
-```
+
 > None that your alias for python 3.5 or higher might be `python`, `python3.5` etc. instead of `python3` 
 
-If there are any problems later with Cython despite successfull build, then go to _cython_modules_ folder and run:
+#### Windows users
+If you are on Windows machine, then just run the following command that uses python:
 ```bash
 python setup.py build_ext --inplace
+```
+
+For other platforms, if there are any problems later with Cython despite successfull build, then go to _cython_modules_ folder and run:
+```bash
+python cython_modules/ex_setup.py build_ext --build-lib cython_modules/build --inplace
 ```
 _This step might not be necessary since we have provided automatic build feature that builds up the Cython code at the start of the software._
 
