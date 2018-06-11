@@ -10,10 +10,10 @@ To do that, please go to [Python main page](https://www.python.org/) and install
 There are several options to download software
 1. Cloning git repository <br />
 This option requires git software. If you have it, you probably know how to clone a repository
-2. Downloading release
-Standard way of downloading this software <br />
+2. Downloading a release <br />
+The way of downloading this software <br />
 Go [here](https://github.com/LemurPwned/spintronics-visual/releases) and pick the most suitable release <br />
-(if you don't know which one, pick latest)
+(if you don't know which one, pick the latest)
 
 ### Installing requirements
 If you've cloned or downloaded this project, go to the main project folder and type in:
@@ -22,13 +22,12 @@ pip3 install -r requirements.txt
 ```
 > None that your alias for pip might be `pip3`, `pip3.5` etc. instead of `pip` 
 
-This command should install all of the required python packages required to run the software. If any package fails to install, please resolve the installation issue and then proceed with further instructions.
+This command should install all of the python packages required to run the software. If any package fails to install, please resolve the installation issue and then proceed with further instructions.
 
 As we've installed all the requirements, we are almost ready to go!
 
 ### Building Cython
 We need to set up Cython code that makes the python code run faster as it is precompiled to C lanugage. In order to do that, make sure you run a makefile by typing `make` in a command line. 
-
 
 > None that your alias for python 3.5 or higher might be `python`, `python3.5` etc. instead of `python3` 
 
@@ -38,11 +37,14 @@ If you are on Windows machine, then just run the following command that uses pyt
 python setup.py build_ext --inplace
 ```
 
-For other platforms, if there are any problems later with Cython despite successfull build, then go to _cython_modules_ folder and run:
+#### For other platforms
+Do it only in case of problems - Cython should build automatically at startup.
+
+However, if there are any problems later with Cython, despite a successfull build, then go to _cython_modules_ folder and run:
 ```bash
 python cython_modules/ex_setup.py build_ext --build-lib cython_modules/build --inplace
 ```
-_This step might not be necessary since we have provided automatic build feature that builds up the Cython code at the start of the software._
+_Again, this step is not necessary since we have provided automatic build feature that builds up the Cython code at the start of the software._
 
 ### Done!
 Congratulations, if none of the above failed, you're ready to go! 
