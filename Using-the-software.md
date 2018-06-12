@@ -23,3 +23,18 @@ There is also a third 2D plot option:
 * 2D Layer
 
 2D Layer plots a selected layer on the 2D surface where a colour of the pixel is determined according to the dot product performed on the picked relative vector. Uses Matplotlib engine, thus it is not recommended to use with multiple windows on a greater display speed.
+
+### Recording
+To start a recording and pause it, use a start/stop recording button or key.
+In order to specify a location when screenshots will be saved, go to _Options->Frame directory_.
+When you have saved all the screenshots and are interested in composing a movie out of them, then go again to _Options->Movie composer_ and select a directory with screenshots that are to be merged into a film. 
+Please note that you have to have _ffmpeg_ software to run this. On Linux it can be installed from the repositories, but on Windows you must fetch it from the internet, for example [here](https://www.ffmpeg.org/download.html).
+
+
+### Key shortcuts in OpenGL contexts
+Some of the shortcuts are visible in toolbar (since v.0.6-alpha) 
+* I - zoom in function. 
+* O - zoom out function. 
+* R - Reset function - reset all camera and object changes to default state. 
+* Y - start/stop recording. 
+* S - take a Screenshot of a current frame.
