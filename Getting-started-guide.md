@@ -1,3 +1,5 @@
+Before we start, it is assumed that for all operating system a command line will be used to type in commands listed below.
+On Windows you can either use cmd or Powershell, on Linux and Mac - standard terminal is enough.
 # Getting started
 This page will take you on the quick installation tour and will help you set up the environment for spintronics-visual software. 
 Following instructions should be valid for all modern platforms and operating systems (including Windows/Mac/Linux)
@@ -32,7 +34,7 @@ We need to set up Cython code that makes the python code run faster as it is pre
 > None that your alias for python 3.5 or higher might be `python`, `python3.5` etc. instead of `python3` 
 
 #### Windows users
-If you are on Windows machine, then just run the following command that uses python:
+If you are on Windows machine, go to _cython_modules_ folder, then just run the following command that uses python:
 ```bash
 python setup.py build_ext --inplace
 ```
