@@ -17,6 +17,23 @@ The way of downloading this software <br />
 Go [here](https://github.com/LemurPwned/spintronics-visual/releases) and pick the most suitable release <br />
 (if you don't know which one, pick the latest)
 
+## Installing via file
+If you are using Mac or Linux, just launch the software by typing in the command:
+```bash
+python main.py
+```
+Automatic build will provide the 
+if you are using Windows, firstly run 
+```bash
+installation.bat
+``` 
+by clicking on it. 
+After the installation has succeded, you can launch the software by clicling `
+``` bash
+VISM.bat 
+``` 
+
+## Installing and building manually
 ### Installing requirements
 If you've cloned or downloaded this project, go to the main project folder and type in:
 ```bash
